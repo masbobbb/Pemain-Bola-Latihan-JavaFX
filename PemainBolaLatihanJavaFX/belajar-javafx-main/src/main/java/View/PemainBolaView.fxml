@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.PemainBolaController">
+   <children>
+      <TextField fx:id="txtNamaLengkap" layoutX="57.0" layoutY="92.0" prefHeight="25.0" prefWidth="174.0" />
+      <TextField fx:id="txtId" layoutX="57.0" layoutY="38.0" prefHeight="25.0" prefWidth="174.0" />
+      <TextField fx:id="txtClub" layoutX="351.0" layoutY="93.0" prefHeight="25.0" prefWidth="174.0" />
+      <TextField fx:id="txtNegara" layoutX="350.0" layoutY="38.0" prefHeight="25.0" prefWidth="174.0" />
+      <Label layoutX="57.0" layoutY="74.0" text="NamaLengkap" />
+      <Label layoutX="57.0" layoutY="21.0" text="Id" />
+      <Label layoutX="351.0" layoutY="19.0" prefHeight="17.0" prefWidth="104.0" text="Negara" />
+      <Label layoutX="350.0" layoutY="75.0" text="Club" />
+      <TableView fx:id="tvPemainBola" layoutX="32.0" layoutY="173.0" prefHeight="205.0" prefWidth="535.0">
+        <columns>
+          <TableColumn fx:id="colId" prefWidth="113.99993896484375" text="Id" />
+          <TableColumn fx:id="colNamaLengkap" prefWidth="170.00003051757812" text="NamaLengkap" />
+          <TableColumn fx:id="colNegara" prefWidth="128.66668701171875" text="Negara" />
+          <TableColumn fx:id="colClub" prefWidth="119.33328247070312" text="Club" />
+        </columns>
+      </TableView>
+      <Button layoutX="174.0" layoutY="135.0" mnemonicParsing="false" onAction="#handleAddPemainBola" prefHeight="25.0" prefWidth="76.0" text="Add" />
+      <Button layoutX="261.0" layoutY="135.0" mnemonicParsing="false" onAction="#handleEditPemainBola" prefHeight="25.0" prefWidth="76.0" text="Edit" />
+      <Button layoutX="349.0" layoutY="135.0" mnemonicParsing="false" onAction="#handleDeletePemainBola" prefHeight="25.0" prefWidth="76.0" text="Delete" />
+   </children>
+</AnchorPane>
